@@ -18,6 +18,8 @@ A Lean 4 library. Under Mathlib's `RiemannHypothesis` there is a constant `C > 0
 
 Every theorem depends only on the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
+**Earlier work.** Lean proofs of the same consequence of RH were public before this library: google-deepmind/cryptids (RH ⇒ |ψ(x) − x| ≤ (7/8)√x (log x)², 9 Oct 2026) and ChironTheCentaur/rh-lab-littlewood-mod4 (`LeanClassics/Cramer.lean`, a prime in (x, x + C√x log x], 26 Nov 2026, a shorter interval than here). This library takes a different route, through Tau Ceti's first Riesz remainder, and also gives a lower bound for ψ(x + H) − ψ(x) for every H in [2√x, x].
+
 **Method.** Let `R(y)` be the first Riesz remainder of ζ, that is `Σ_{n ≤ y} Λ(n)(y/n - 1) - y log y + (1 + γ) y`. Tau Ceti's explicit formula writes `R(y)` as `Σ_ρ m_ρ y^ρ / (ρ(1 - ρ))` plus a gamma term and `log 2π`. Under the Riemann hypothesis each zero term of `R(y + h) - R(y)` is at most `m_ρ min(h / (√y ‖ρ‖), 3 √y / ‖ρ‖²)`. The zero counts in unit height bands, `O(log T)` each, then give `|R(y + h) - R(y)| ≪ (h / √y) (log y)² + 1`. A comparison of `S` at the cutoffs `y` and `y + h`, with `h = √x`, gives `ψ(x + H) - ψ(x) ≥ H - O(√x (log x)²)`. With `ψ - θ = O(√x)`, the interval `(x, x + H]` contains a prime when `H = C √x (log x)²`. No contour integral is needed beyond Tau Ceti's formula.
 
 **Credits.**
