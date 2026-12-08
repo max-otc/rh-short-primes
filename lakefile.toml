@@ -1,0 +1,22 @@
+name = "RHShortPrimes"
+defaultTargets = ["RHShortPrimes"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "1fb0789b2d6f20cffded6f99a9f4739c45dbb791"
+
+[[lean_lib]]
+name = "RHShortPrimes"
+
+# Tau Ceti's public artifact cache (read only), used by `lake cache get` in the README.
+[[cache.service]]
+name = "tauceti-public"
+kind = "s3"
+artifactEndpoint = "https://cache.taucetiproject.org/artifacts"
+revisionEndpoint = "https://cache.taucetiproject.org/revisions"
