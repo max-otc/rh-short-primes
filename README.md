@@ -22,8 +22,8 @@ Every theorem depends only on the axioms `propext`, `Classical.choice` and `Quot
 
 **Credits.**
 - L. Alpöge: the Lean proof of the Riemann hypothesis, and the normalisation of the first Riesz remainder (`Formalism.Gz`) that Tau Ceti follows.
-- [Tau Ceti](https://github.com/TauCetiProject/TauCeti), commit `1fb0789b`, Apache-2.0: the first Riesz explicit formula for ζ (`PrimitiveDirichletCharacter.rieszRemainder_one_eq_riemannZetaRieszZeroSide`), its bound under a zero-free half-plane (`exists_norm_rieszRemainder_one_le_rpow`), zero multiplicities and band counts (`exists_sum_zetaZeroMult_le_of_abs_im_sub_le`, `sum_filter_floor_abs_im_eq_le_of_band_le`), and `Chebyshev.psi_sub_theta_le_mul_sqrt`.
-- [Mathlib](https://github.com/leanprover-community/mathlib4), commit `31ce06ea`: `RiemannHypothesis`, Chebyshev's `ψ` and `θ`, harmonic numbers, the mean value inequality, and the growth of `log`.
+- [Tau Ceti](https://github.com/TauCetiProject/TauCeti), commit `1fb0789b`, Apache-2.0: the first Riesz explicit formula for ζ (`PrimitiveDirichletCharacter.rieszRemainder_one_eq_riemannZetaRieszZeroSide`), its bound under a zero-free half-plane (`exists_norm_rieszRemainder_one_le_rpow`), zero multiplicities and band counts (`exists_sum_zetaZeroMult_le_of_abs_im_sub_le`, `sum_filter_floor_abs_im_eq_le_of_band_le`).
+- [Mathlib](https://github.com/leanprover-community/mathlib4), commit `31ce06ea`: `RiemannHypothesis`, Chebyshev's `ψ` and `θ`, the bound `ψ - θ = O(√x)` (`Chebyshev.psi_sub_theta_le_mul_sqrt`), harmonic numbers, the mean value inequality, and the growth of `log`.
 - The mathematics: H. von Koch (1901), `ψ(x) = x + O(√x (log x)²)` under the Riemann hypothesis; H. Cramér (1920), prime gaps `O(√p log p)` under the Riemann hypothesis; H. Davenport, *Multiplicative Number Theory*, Ch. 17–18.
 
 **Build.** Lean v4.37.0-rc1.
